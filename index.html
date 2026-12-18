@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Anukkragha S | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #243047;
+      background: #f5f7fb;
+    }
+
+    header {
+      background: #172554;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h2 {
+      font-size: 1.25rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #93c5fd;
+    }
+
+    .hero {
+      min-height: 330px;
+      padding: 85px 8%;
+      text-align: center;
+      background: #dbeafe;
+    }
+
+    .hero h1 {
+      color: #172554;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 22px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #1d4ed8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 28px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
+    }
+
+    section h2 {
+      color: #1e40af;
+      margin-bottom: 14px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills span {
+      background: #eaf1ff;
+      color: #1e40af;
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 0.95rem;
+    }
+
+    .project {
+      border-left: 4px solid #2563eb;
+      padding: 8px 0 8px 15px;
+      margin-top: 12px;
+    }
+
+    .project h3 {
+      margin-bottom: 5px;
+    }
+
+    .contact a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #64748b;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      section {
+        margin: 18px 12px;
+        padding: 22px;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>SRI ANUKKRAGHA S</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Hello, I'm SRI ANUKKRAGHA S</h1>
+      <p>Third-Year Computer Science Engineering Student</p>
+      <a class="button" href="#about">Know More</a>
+    </div>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a third-year Computer Science and Engineering student
+        interested in networking, cybersecurity, cryptography, and
+        technology. I enjoy learning new concepts and building projects
+        that help me improve my technical skills.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Areas of Interest</h2>
+      <div class="skills">
+        <span>Computer Networks</span>
+        <span>Cybersecurity</span>
+        <span>Cryptography</span>
+        <span>Web Development</span>
+        <span>Entrepreneurship</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Secure File Sharing Using Cryptography</h3>
+        <p>A project focused on protecting shared files using encryption.</p>
+      </div>
+      <div class="project">
+        <h3>AI-Based Traffic Violation Detection</h3>
+        <p>A project idea focused on detecting traffic violations using AI.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:srianukkragha@example.com">srianukkragha@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/anukkragha">github.com/anukkragha</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/">Add your LinkedIn profile</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sri Anukkragha . All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
